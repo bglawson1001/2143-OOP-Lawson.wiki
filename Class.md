@@ -1,5 +1,6 @@
 A class is defined as template/blueprint for an object. It will have the data and methods that the particular object will contain. 
 
+```
 class Box {
 private: // not necessary since default is private
   double length;
