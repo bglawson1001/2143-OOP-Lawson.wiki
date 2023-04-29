@@ -17,6 +17,4 @@ public:
         data = x;
         next = nullptr;
     }
-
-
 };
