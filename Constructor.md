@@ -1,4 +1,4 @@
-A constructor is a unique type of function used to create an object. 
+A constructor is a unique type of function used to create an object. In this example below nodes are used for a linked list. 
 
 ```
 struct Node {
