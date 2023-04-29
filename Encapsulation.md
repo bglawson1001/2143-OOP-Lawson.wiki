@@ -2,6 +2,7 @@ Encapsulation involves specificing which data can be accessed from a class. Ther
 In this example the vector class includes various data and methods used to modify a linked list. The head and rear are private because they need
 to be protected, while the methods used to modify the linked list are public. 
 
+```
 class Vector {
 private:
     Node* Head;
