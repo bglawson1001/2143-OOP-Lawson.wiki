@@ -1,5 +1,6 @@
 A constructor is a unique type of function used to create an object. 
 
+```
 struct Node {
 public:
     int data;
