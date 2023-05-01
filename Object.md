@@ -1,5 +1,6 @@
 It is an instance of a class. Memory is allocated when an object is created. 
 
+```
 // sample function
 void sampleFunction() {
     // create objects
